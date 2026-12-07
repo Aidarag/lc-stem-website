@@ -73,6 +73,7 @@ export default function Footer() {
                 { name: 'Home', href: '/' },
                 { name: 'About', href: '/about' },
                 { name: 'Programs', href: '/programs/computer-information-systems' },
+                { name: 'Opportunities', href: '/opportunities' },
                 { name: 'Summer STEM', href: 'https://stem-program-delta.vercel.app/', external: true },
                 { name: 'Spotlights', href: '/spotlight' },
                 { name: 'Achievements', href: '/projects' },
