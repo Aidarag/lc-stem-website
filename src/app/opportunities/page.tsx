@@ -44,10 +44,12 @@ export default function OpportunitiesPage() {
                         <span className="sr-only">{department.label} </span>
                         {category.label}
                       </span>
-                      <span className="rounded-full bg-purple-50 px-2.5 py-0.5 font-mono text-xs font-bold text-purple-700">
-                        {count}
-                        <span className="sr-only"> listed</span>
-                      </span>
+                      {count > 0 && (
+                        <span className="rounded-full bg-purple-50 px-2.5 py-0.5 font-mono text-xs font-bold text-purple-700">
+                          {count}
+                          <span className="sr-only"> listed</span>
+                        </span>
+                      )}
                     </Link>
                   </li>
                 );
