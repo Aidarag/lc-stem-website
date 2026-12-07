@@ -1,7 +1,7 @@
 import Link from 'next/link';
 import Image from 'next/image';
-import logoDark from '../../../public/images/lc-stem-logo-dark.png';
-import logoLight from '../../../public/images/lc-stem-logo-light.png';
+import logoDark from '../../../public/images/livingstone-stem-logo-dark.png';
+import logoLight from '../../../public/images/livingstone-stem-logo-light.png';
 
 interface LogoProps {
   variant?: 'light' | 'dark';
@@ -14,16 +14,16 @@ export default function Logo({ variant = 'light', size = 'md' }: LogoProps) {
 
   const heightClasses = {
     sm: 'h-12',
-    md: 'h-16',
-    lg: 'h-22',
+    md: 'h-22',
+    lg: 'h-40',
   };
 
   return (
     <Link href="/" className="group inline-flex items-center select-none cursor-pointer">
-      <div className="relative flex items-center justify-start py-1">
+      <div className="relative flex items-center justify-start">
         <Image
           src={logoImg}
-          alt="LC STEM Logo"
+          alt="Livingstone College STEM"
           className={`${heightClasses[size]} w-auto object-contain transition-transform duration-300 group-hover:scale-[1.03]`}
         />
       </div>
